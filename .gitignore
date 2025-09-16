@@ -1,0 +1,28 @@
+# Large dataset files
+*.zolca
+final_sih_datasets/processed_data/final_combined_lca_dataset.csv
+final_sih_datasets/
+
+# Other large files  
+*.zip
+*.tar.gz
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.env
+.venv
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
